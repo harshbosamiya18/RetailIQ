@@ -1,0 +1,3 @@
+H0,H1,test,statistic,p_value,difference_non_uk_minus_uk,ci_low,ci_high
+UK and non-UK order values have the same distribution,They differ,Mann-Whitney U,919697.5,2.729503659162481e-36,126.22041666666667,92.23414999999996,163.99011996753248
+Repeat buying is independent of UK status,They are associated,Chi-square,0.7258576282889653,0.39422919659475386,-0.018595648516908314,-0.05959753811326873,0.022406241079452105

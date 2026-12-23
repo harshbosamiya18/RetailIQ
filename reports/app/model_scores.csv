@@ -1,0 +1,17 @@
+task,model,metric,score
+purchase,logistic,validation_pr_auc,0.7031402288209325
+purchase,random_forest,validation_pr_auc,0.7218927427721517
+purchase,gradient_boosting,validation_pr_auc,0.7200355536476429
+value,linear,validation_mae,281.5132714285125
+value,random_forest,validation_mae,281.9161436391373
+value,gradient_boosting,validation_mae,268.87354154173767
+purchase,random_forest,test_roc_auc,0.7962127378627394
+purchase,random_forest,test_pr_auc,0.7743404175623879
+purchase,random_forest,test_precision_top10pct,0.9276190476190476
+purchase,random_forest,test_base_rate,0.4351217656012177
+value,gradient_boosting,test_mae,388.7903617206894
+value,gradient_boosting,test_rmse,2182.80129352179
+value,gradient_boosting,test_r2,0.5244601508950433
+value,baseline_last_90d,test_mae,408.45478348554036
+value,baseline_last_90d,test_rmse,2146.1534629060206
+value,baseline_last_90d,test_r2,0.5402941213061659

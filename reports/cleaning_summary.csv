@@ -1,0 +1,9 @@
+RowCategory,rows,revenue_gbp
+accounting_adjustment,6,-147614.08
+duplicate_across_sheets,22202,376266.82
+duplicate_within_sheet,12133,55450.05
+non_positive_price,2572,0.0
+non_positive_quantity,3393,0.0
+non_product,5793,75748.71
+return,17915,-716462.57
+sale,1003357,19643861.64

@@ -1,0 +1,4 @@
+segment,available,baseline_rate,minimum_lift,needed_per_group,feasible
+At Risk,328,0.3447956362608527,0.05,1463,False
+At Risk,328,0.3447956362608527,0.08,580,False
+At Risk,328,0.3447956362608527,0.1,374,False
