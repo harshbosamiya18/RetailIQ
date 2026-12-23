@@ -3,6 +3,9 @@
 Predicts repeat purchases and 90-day revenue, segments customers, recommends
 products and forecasts weekly demand for a UK online gift retailer.
 
+**Live app:** 
+https://retailiq-harshg18.streamlit.app/
+
 ## Data
 [UCI Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 (Chen, D.), 1,067,371 rows, Dec 2009 to 9 Dec 2011. Net revenue after cleaning:
